@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Categories</title>
+    <link href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%201.html" rel="stylesheet">
+    <link href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%204.html" rel="stylesheet">
+    <link href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%202.html" rel="stylesheet">
+    <link href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%203.html" rel="stylesheet">
+    <link href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%206.html" rel="stylesheet">
+    <link href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%207.html" rel="stylesheet">
+    <link href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%208.html" rel="stylesheet">
+    <link href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%205.html" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #0D0D1A;
+            color: white;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgb(209, 8, 41);
+            padding: 15px;
+        }
+        header nav ul {
+            ling: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+        }
+        header nav ul li {
+            margin: 0 20px;
+        }
+
+        header nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        header nav ul li a:hover{
+        text-decoration: underline;
+        ist-style: none;}
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .category {
+            background: #1A1A2E;
+            padding: 5px;
+            border-radius: 10px;
+        }
+
+        .tag {
+            background: white;
+            color: black;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .movies {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            margin-top: 15px;
+        }
+
+        .movie {
+            text-align: center;
+        }
+
+        .movie img {
+            width: 120px;
+            height: 180px;
+            border-radius: 5px;
+        }
+
+        .next {
+            background: #800080;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="C:\Users\Pc Expert\Desktop\html file\.vscode\assignment 2.html\logo_c.png">PickAMovieForMe.com</a></li>
+                <li><a href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%202.html">movie picker</a></li>
+                <li><a href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%203.html">select movie </a></li>
+               <li><a href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%204.html">movie selector</a></li>
+                <li><a href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%205.html">Top Genres</a></li>
+                <li><a href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%206.html">Top Actors</a></li>
+                <li><a href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%208.html">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="container">
+        <div class="category">
+            <h3><span class="tag">3.FAMILY➝</span></h3>
+            <div class="movies">
+                <div class="movie">
+                    <img src="C:\Users\Pc Expert\Desktop\html file\.vscode\assignment 2.html\m.1.jpg" alt="Alexander">
+                    <p>ALEXANDER</p>
+                </div>
+                <div class="movie">
+                    <img src="C:\Users\Pc Expert\Desktop\html file\.vscode\assignment 2.html\m.2.jpg" alt="Father of the Bride">
+                    <p>FATHER OF BRIDE</p>
+                </div>
+                <div class="movie">
+                    <img src="C:\Users\Pc Expert\Desktop\html file\.vscode\assignment 2.html\m.3.jpg" alt="Harry Potter">
+                    <p>HARRY POTTER</p>
+                </div>
+                <button class="next">NEXT ➝</button>
+            </div>
+        </div>
+
+        <div class="category">
+            <h3><span class="tag">4.ADVENTURE➝</span></h3>
+            <div class="movies">
+                <div class="movie">
+                    <img src="C:\Users\Pc Expert\Desktop\html file\.vscode\assignment 2.html\m.4.jpg" alt="Antman">
+                    <p>ANTMAN</p>
+                </div>
+                <div class="movie">
+                    <img src="C:\Users\Pc Expert\Desktop\html file\.vscode\assignment 2.html\m.5.jpg" alt="Avengers">
+                    <p>AVENGERS</p>
+                </div>
+                <div class="movie">
+                    <img src="C:\Users\Pc Expert\Desktop\html file\.vscode\assignment 2.html\m.6.jpg" alt="Black Panther">
+                    <p>BLACK PANTHER</p>
+                </div>
+                <button class="next">NEXT ➝</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

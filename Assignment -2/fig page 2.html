@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Recommendation Engine</title>
+    <link href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%201.html" rel="stylesheet">
+    <link href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%204.html" rel="stylesheet">
+    <link href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%202.html" rel="stylesheet">
+    <link href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%203.html" rel="stylesheet">
+    <link href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%206.html" rel="stylesheet">
+    <link href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%207.html" rel="stylesheet">
+    <link href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%208.html" rel="stylesheet">
+    <link href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%205.html" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #040114;
+            color: white;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgb(209, 8, 41);
+            padding: 15px;
+        }
+        header nav ul {
+            ling: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+        }
+        header nav ul li {
+            margin: 0 20px;
+        }
+
+        header nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        header nav ul li a:hover{
+        text-decoration: underline;
+        ist-style: none;}
+
+        .container {
+            max-width: 800px;
+            padding: 20px;
+        }
+
+        .title {
+            font-size: 28px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .image-container {
+            width: 100%;
+            max-width: 700px;
+            margin-bottom: 20px;
+        }
+
+        .image-container img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .description {
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            max-width: 600px;
+            margin-bottom: 20px;
+        }
+
+        .stats div {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .start-button {
+            background-color: rgb(255, 0, 55);
+            color: white;
+            padding: 10px 20px;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .hand-logo {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background-color: rgb(15, 128, 233);
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 14px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .hand-logo::before {
+            content: '👇';
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="C:\Users\Pc Expert\Desktop\html file\.vscode\logo_c.png">PickAMovieForMe.com</a></li>
+                <li><a href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%202.html">movie picker</a></li>
+                <li><a href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%203.html">select movie </a></li>
+               <li><a href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%204.html">movie selector</a></li>
+                <li><a href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%205.html">Top Genres</a></li>
+                <li><a href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%206.html">Top Actors</a></li>
+                <li><a href="file:///C:/Users/Pc%20Expert/Desktop/html%20file/.vscode/fig%20page%208.html">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="hand-logo">Movie Picker</div>
+
+    <div class="container">
+        <div class="title">Movie Recommendation Engine</div>
+
+        <div class="image-container">
+            <img src="C:\Users\Pc Expert\Desktop\html file\.vscode\diya.image.png" alt="Movie Recommendation">
+        </div>
+
+        <div class="description">
+            You cannot decide between thousands of movies available for streaming?
+            Answer the question and let us do the work!
+        </div>
+
+        <div class="stats">
+            <div>810 Movies</div>
+            <div>20 Genres</div>
+            <div>10000+ Actors</div>
+        </div>
+
+        <button class="start-button">Start Now</button>
+    </div>
+
+</body>
+</html>
